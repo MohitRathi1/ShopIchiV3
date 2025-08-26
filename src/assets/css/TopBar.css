@@ -1,0 +1,30 @@
+.top-info-bar {
+  background: #fdd835; /* yellow bar */
+  font-size: 14px;
+  padding: 5px 0;
+}
+
+.main-navbar {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.logo-img {
+  height: 10vh;
+  width: auto;
+}
+
+.search-bar input {
+  width:50%;
+  border-radius:3vh;
+  padding: 8px 15px;
+  border: 1px solid #ddd;
+}
+
+.category-bar {
+  color: #5a5a5a;
+}
+
+.category-bar span {
+  cursor: pointer;
+}
